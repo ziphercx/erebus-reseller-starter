@@ -1,0 +1,18 @@
+{
+  "name": "erebus-reseller-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official starter kit & SDK for Erebus Reseller Partner API (Discord, Telegram, Next.js)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/*/test/*.test.mjs"
+  },
+  "license": "MIT"
+}

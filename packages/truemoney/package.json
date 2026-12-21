@@ -1,0 +1,17 @@
+{
+  "name": "@erebus/truemoney",
+  "version": "1.0.0",
+  "description": "TrueMoney Angpao voucher redeemer for Node.js using browser TLS impersonation (impit)",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {
+    "impit": "^0.5.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT"
+}
